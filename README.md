@@ -1,6 +1,6 @@
 # 1millionPrompter
 
-The One Million Prompters initiative is a free, three-year AI and prompt engineering training program launched in Dubai (UAE) under H.H. Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum and overseen by the Dubai Future Foundation (DFF). You can sign up and take the course directly on the One Million AI Prompters portal.
+The One Million Prompters initiative is a free, AI and prompt engineering training program launched in Dubai (UAE) under H.H. Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum and overseen by the Dubai Future Foundation (DFF). You can sign up and take the course directly on the One Million AI Prompters portal.
 
 Program Overview
 
